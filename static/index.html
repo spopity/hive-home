@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#070a12">
+<title>The hive</title>
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main>
+<header>
+  <h1><img src="favicon.svg" alt="" width="44" height="44"> <span>The hive<small>Everything at home, one tap away</small></span></h1>
+  <p id="summary" class="pill" role="status">Checking…</p>
+</header>
+<div class="search">
+  <label for="q" class="sr">Search</label>
+  <input id="q" type="search" placeholder="Search…  ( / )" autocomplete="off" enterkeyhint="go">
+</div>
+<nav id="chips" aria-label="Categories"></nav>
+<p id="error" class="error" role="alert" hidden></p>
+<div id="sections"></div>
+<p id="empty" class="muted" hidden>Nothing matches. Press Esc to clear.</p>
+<footer class="muted">Up/down is checked every minute from the hive. Links work on the home network.</footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+{
+  "categories": [
+    {"id": "home", "name": "Home", "icon": "🏡", "color": "#fbbf24", "about": "The house and everything in it"},
+    {"id": "car", "name": "Car", "icon": "🚗", "color": "#34d399", "about": "The ID.3: charging and what it costs"},
+    {"id": "personal", "name": "Personal", "icon": "✨", "color": "#f472b6", "about": "Training and trips"},
+    {"id": "network", "name": "Network", "icon": "📡", "color": "#38bdf8", "about": "Internet, Wi-Fi and the router"},
+    {"id": "servers", "name": "Servers & storage", "icon": "🗄️", "color": "#a78bfa", "about": "Proxmox, its power use and the NAS"},
+    {"id": "media", "name": "Media", "icon": "🎬", "color": "#fb7185", "about": "Films and series"},
+    {"id": "background", "name": "Runs in the background", "icon": "⏱️", "color": "#94a3b8", "about": "No page: these send a Telegram message when needed"}
+  ],
+  "links": [
+    {"cat": "home", "name": "Home Assistant", "icon": "🏠", "url": "http://192.168.1.12/", "about": "Lights, heating, cameras, appliances and automations"},
+    {"cat": "home", "name": "Wall dashboard", "icon": "🖼️", "url": "http://192.168.1.12/wall-dark/home", "mine": true, "about": "The tablet panel: weather, lights, heating, cameras and the doorbell", "check": "http://192.168.1.12/"},
+
+    {"cat": "car", "name": "ID.3 charging cost", "icon": "⚡", "url": "http://192.168.1.16:8090/", "mine": true, "about": "Every charge, odometer, battery level and cost per 100 km"},
+    {"cat": "car", "name": "Km driven", "icon": "📈", "url": "http://192.168.1.16:8090/#km", "mine": true, "about": "Chart of km driven per week, month and year, with what they cost", "check": "http://192.168.1.16:8090/"},
+    {"cat": "car", "name": "EV Car page", "icon": "🔌", "url": "http://192.168.1.12/wall-dark/ev-car", "mine": true, "about": "Charger controls, battery, range and energy charged, in Home Assistant", "check": "http://192.168.1.12/"},
+
+    {"cat": "personal", "name": "AI Coach", "icon": "🏃", "url": "http://192.168.1.18:8000/", "mine": true, "about": "Training plans and chat with the coach", "check": false, "why": "Opens only on your own devices"},
+    {"cat": "personal", "name": "Cheap flights", "icon": "✈️", "url": "http://192.168.1.16:8091/", "mine": true, "about": "Cheapest flights from Bratislava, Vienna and Budapest"},
+
+    {"cat": "network", "name": "Network AI", "icon": "🛰️", "url": "https://network-ai.example.ts.net/", "mine": true, "about": "Router health, devices, internet use, DNS and alerts", "check": false, "why": "Through Tailscale, at home or away"},
+    {"cat": "network", "name": "Tshoot", "icon": "🩺", "url": "https://network-ai.example.ts.net/#/tshoot", "mine": true, "about": "Chat that troubleshoots the router, changes need your approval", "check": false, "why": "Through Tailscale, at home or away"},
+    {"cat": "network", "name": "Router", "icon": "📶", "url": "https://192.168.1.1:8443/", "about": "ASUS RT-AX88U Pro settings, Wi-Fi and the mesh"},
+    {"cat": "network", "name": "AdGuard Home", "icon": "🛡️", "url": "http://192.168.1.1:3000/", "about": "Ad and tracker blocking for the whole network"},
+
+    {"cat": "servers", "name": "Proxmox", "icon": "🧱", "url": "https://192.168.1.13:8006/", "about": "The server running all the containers"},
+    {"cat": "servers", "name": "Proxmox power", "icon": "🔋", "url": "http://192.168.1.16:8080/", "mine": true, "about": "What the server draws from the wall and what it costs"},
+    {"cat": "servers", "name": "Synology NAS", "icon": "💾", "url": "https://192.168.1.11:5001/", "about": "Files, photos and backups"},
+
+    {"cat": "media", "name": "Plex", "icon": "🍿", "url": "http://192.168.1.14:32400/web", "about": "Watch films and series", "check": "http://192.168.1.14:32400/identity"},
+    {"cat": "media", "name": "Radarr", "icon": "🎞️", "url": "http://192.168.1.15:7878/", "about": "Film library and wanted list"},
+    {"cat": "media", "name": "qBittorrent", "icon": "⬇️", "url": "http://192.168.1.15:8080/", "about": "Downloads"},
+    {"cat": "media", "name": "Prowlarr", "icon": "🔎", "url": "http://192.168.1.17:9696/", "about": "Indexers for Radarr"},
+
+    {"cat": "background", "name": "Frost alert", "icon": "❄️", "where": "on the hive", "mine": true, "about": "Warns the day before the temperature drops to 0 °C"},
+    {"cat": "background", "name": "Home Assistant self-heal", "icon": "🩹", "where": "on network-ai", "mine": true, "about": "Reloads integrations that break after a power cut, and tells you"},
+    {"cat": "background", "name": "Router backups", "icon": "🗃️", "where": "on network-ai", "mine": true, "about": "Copies the router's settings every night, keeps 14 days"}
+  ]
+}
